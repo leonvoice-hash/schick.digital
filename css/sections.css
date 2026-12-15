@@ -1,0 +1,67 @@
+/* Datenschutzerklärung */
+.datenschutz {
+  max-width: 75ch;              /* angenehme Zeilenlänge, .container wäre mit 1180px zu breit */
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  hyphens: auto;                /* braucht lang="de" im <html> */
+}
+
+.datenschutz h2 {
+  margin-top: 2.5rem;           /* nötig: style.css setzt margin-top: 0 */
+}
+
+.datenschutz h3 {
+  margin-top: 1rem;             /* nötig: style.css setzt margin-top: 0 */
+}
+
+.datenschutz ul {
+  padding-left: 1.5rem;
+}
+
+.datenschutz li {
+  margin-bottom: 0.5rem;
+}
+
+.datenschutz li::marker {
+  color: #000;
+}
+
+.datenschutz address {
+  font-style: normal;
+  margin: 1rem 0;
+}
+
+.datenschutz a {
+  overflow-wrap: anywhere;
+}
+
+.datenschutz-hinweis {
+  margin-top: 3rem;
+  font-size: 0.875rem;
+}
+
+/* Impressum */
+
+.datenschutz,
+.impressum {
+  max-width: 75ch;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  hyphens: auto;
+}
+
+.datenschutz h2,
+.impressum h2 {
+  margin-top: 2.5rem;           /* nötig: style.css setzt margin-top: 0 */
+}
+
+.datenschutz address,
+.impressum address {
+  font-style: normal;
+  margin: 1rem 0;
+}
+
+.datenschutz a,
+.impressum a {
+  overflow-wrap: anywhere;
+}

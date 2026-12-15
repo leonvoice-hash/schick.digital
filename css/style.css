@@ -430,7 +430,7 @@ p {
 @media (hover: hover) {
   .service-card:hover,
   .service-note:hover {
-    border-color: var(--blue);
+    border-color: var(--gray);
   }
 }
 
