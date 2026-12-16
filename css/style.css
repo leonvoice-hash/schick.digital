@@ -349,7 +349,7 @@ p {
 
 .mini-label {
   color: var(--cyan);
-  margin-bottom: 28px;
+  /* margin-bottom: 28px; */
 }
 
 .problem-solution h3 {
@@ -411,10 +411,11 @@ p {
    ========================================================================== */
 
   .services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
-    margin-top: 80px;
+  --head-gap: 30px; /* Abstand Eyebrow → Überschrift/Text */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 80px;
 }
 
 .service-card,
@@ -443,7 +444,7 @@ p {
   font-size: 1.75rem;
   letter-spacing: -.07em;
   line-height: 1.05;
-  margin: 30px 0;
+  margin: var(--head-gap) 0 30px;
 }
 
 .service-card ul {
@@ -462,6 +463,12 @@ p {
   color: var(--blue);
 }
 
+/* Eyebrows in Card 04 und KI-Card auf gleiche Höhe */
+.card-number,
+.service-note .eyebrow-2 {
+  display: block;
+  line-height: 1.2;
+}
 .card-number-2 {
   color: var(--cyan);
   font-variant-caps: all-small-caps;
@@ -473,16 +480,22 @@ p {
   color: white;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  /* justify-content: space-between entfällt */
+}
+
+.service-note .eyebrow-2 {
+  margin-bottom: 0;
 }
 
 .note-absatz {
-  margin-top: 1.85rem;
+  /* gleicher Abstand wie die h3, abzüglich der größeren Zeilenhöhe */
+  margin-top: calc(var(--head-gap) - 4.6px);
   font-size: 1.2rem;
   font-style: italic;
 }
 
 .note-mark {
+  margin-top: auto; /* schiebt den Stern nach unten */
   font-size: 2rem;
   color: var(--cyan);
 }
@@ -555,7 +568,6 @@ p {
   font-size: 1.3rem;
   font-weight: 500;
   line-height: 1.1;
-  letter-spacing: -.04em;
   margin: 0 0 8px;
 }
 
